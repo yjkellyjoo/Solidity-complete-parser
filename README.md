@@ -1,3 +1,5 @@
+
+
 <div id="top"></div>
 <!--
 *** Thanks for checking out the Best-README-Template. If you have a suggestion
@@ -147,7 +149,7 @@ Try them out and play with them by adding code lines in the `main` function!
 ### (Optional) To regenerate lexer and parser
 If you have edited the .g4 file, you will have to regenerate its lexer and parser using the below command. 
 ```shell
-$ antlr4 -o /antlr4-generated/ -Dlanguage=Python3 -visitor Solidity.g4
+$ antlr4 -o ./antlr4_generated -Dlanguage=Python3 -visitor Solidity.g4
 ```
 
 For more information on the usage options, refer to [ANTLR Tool Command Line Options](https://github.com/antlr/antlr4/blob/master/doc/tool-options.md)
